@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\DATN\\Day03-Database-first\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3F143-AA91-4369-8284-E938FC8D1D14}|Day03-Database-first.csproj|c:\\datn\\day03-database-first\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{59A3F143-AA91-4369-8284-E938FC8D1D14}|Day03-Database-first.csproj|solutionrelative:scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3F143-AA91-4369-8284-E938FC8D1D14}|Day03-Database-first.csproj|c:\\datn\\day03-database-first\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{59A3F143-AA91-4369-8284-E938FC8D1D14}|Day03-Database-first.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3F143-AA91-4369-8284-E938FC8D1D14}|Day03-Database-first.csproj|c:\\datn\\day03-database-first\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A3F143-AA91-4369-8284-E938FC8D1D14}|Day03-Database-first.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3F143-AA91-4369-8284-E938FC8D1D14}|Day03-Database-first.csproj|c:\\datn\\day03-database-first\\areas\\admins\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{59A3F143-AA91-4369-8284-E938FC8D1D14}|Day03-Database-first.csproj|solutionrelative:areas\\admins\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3F143-AA91-4369-8284-E938FC8D1D14}|Day03-Database-first.csproj|c:\\datn\\day03-database-first\\areas\\admins\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A3F143-AA91-4369-8284-E938FC8D1D14}|Day03-Database-first.csproj|solutionrelative:areas\\admins\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3F143-AA91-4369-8284-E938FC8D1D14}|Day03-Database-first.csproj|c:\\datn\\day03-database-first\\day03-database-first.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{59A3F143-AA91-4369-8284-E938FC8D1D14}|Day03-Database-first.csproj|solutionrelative:day03-database-first.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3F143-AA91-4369-8284-E938FC8D1D14}|Day03-Database-first.csproj|c:\\datn\\day03-database-first\\models\\bookstoredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A3F143-AA91-4369-8284-E938FC8D1D14}|Day03-Database-first.csproj|solutionrelative:models\\bookstoredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59A3F143-AA91-4369-8284-E938FC8D1D14}|Day03-Database-first.csproj|c:\\datn\\day03-database-first\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59A3F143-AA91-4369-8284-E938FC8D1D14}|Day03-Database-first.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\DATN\\Day03-Database-first\\Areas\\Admins\\Views\\Books\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admins\\Views\\Books\\Index.cshtml",
+              "ToolTip": "C:\\DATN\\Day03-Database-first\\Areas\\Admins\\Views\\Books\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admins\\Views\\Books\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T06:54:56.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\DATN\\Day03-Database-first\\Areas\\Admins\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admins\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\DATN\\Day03-Database-first\\Areas\\Admins\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "Areas\\Admins\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T06:42:55.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\DATN\\Day03-Database-first\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\DATN\\Day03-Database-first\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-12T06:29:46.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Day03-Database-first",
+              "DocumentMoniker": "C:\\DATN\\Day03-Database-first\\Day03-Database-first.csproj",
+              "RelativeDocumentMoniker": "Day03-Database-first.csproj",
+              "ToolTip": "C:\\DATN\\Day03-Database-first\\Day03-Database-first.csproj",
+              "RelativeToolTip": "Day03-Database-first.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-12T06:28:31.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\DATN\\Day03-Database-first\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\DATN\\Day03-Database-first\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T06:11:34.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\DATN\\Day03-Database-first\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\DATN\\Day03-Database-first\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-12T06:03:54.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookStoreDbContext.cs",
+              "DocumentMoniker": "C:\\DATN\\Day03-Database-first\\Models\\BookStoreDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\BookStoreDbContext.cs",
+              "ToolTip": "C:\\DATN\\Day03-Database-first\\Models\\BookStoreDbContext.cs",
+              "RelativeToolTip": "Models\\BookStoreDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:08:47.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\DATN\\Day03-Database-first\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\DATN\\Day03-Database-first\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T03:39:38.101Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

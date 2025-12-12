@@ -1,0 +1,28 @@
+C:\DATN\hello world\bin\Debug\net8.0\appsettings.Development.json
+C:\DATN\hello world\bin\Debug\net8.0\appsettings.json
+C:\DATN\hello world\bin\Debug\net8.0\hello world.staticwebassets.endpoints.json
+C:\DATN\hello world\bin\Debug\net8.0\hello world.exe
+C:\DATN\hello world\bin\Debug\net8.0\hello world.deps.json
+C:\DATN\hello world\bin\Debug\net8.0\hello world.runtimeconfig.json
+C:\DATN\hello world\bin\Debug\net8.0\hello world.dll
+C:\DATN\hello world\bin\Debug\net8.0\hello world.pdb
+C:\DATN\hello world\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\DATN\hello world\obj\Debug\net8.0\hello world.GeneratedMSBuildEditorConfig.editorconfig
+C:\DATN\hello world\obj\Debug\net8.0\hello world.AssemblyInfoInputs.cache
+C:\DATN\hello world\obj\Debug\net8.0\hello world.AssemblyInfo.cs
+C:\DATN\hello world\obj\Debug\net8.0\hello world.csproj.CoreCompileInputs.cache
+C:\DATN\hello world\obj\Debug\net8.0\hello world.MvcApplicationPartsAssemblyInfo.cache
+C:\DATN\hello world\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\DATN\hello world\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\DATN\hello world\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\DATN\hello world\obj\Debug\net8.0\scopedcss\bundle\hello world.styles.css
+C:\DATN\hello world\obj\Debug\net8.0\staticwebassets.build.json
+C:\DATN\hello world\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\DATN\hello world\obj\Debug\net8.0\staticwebassets.development.json
+C:\DATN\hello world\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\DATN\hello world\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\DATN\hello world\obj\Debug\net8.0\hello world.dll
+C:\DATN\hello world\obj\Debug\net8.0\refint\hello world.dll
+C:\DATN\hello world\obj\Debug\net8.0\hello world.pdb
+C:\DATN\hello world\obj\Debug\net8.0\hello world.genruntimeconfig.cache
+C:\DATN\hello world\obj\Debug\net8.0\ref\hello world.dll
